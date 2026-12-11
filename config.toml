@@ -56,24 +56,9 @@ iconifyClass = "media--feesubukku"
 href = "https://facebook.com/bole.charmynge"
 
 [[site.mediaLinks]]
-name = "Instagram"
-iconifyClass = "media--innsuta"
-href = "https://instagram.com/YtCharmyngeBole"
-
-[[site.mediaLinks]]
 name = "Bluesky"
 iconifyClass = "media--bluesky"
 href = "https://bsky.app/profile/bolepen.ooo"
-
-[[site.mediaLinks]]
-name = "GitHub"
-iconifyClass = "media--github"
-href = "https://github.com/YtCharmyngeBole"
-
-[[site.mediaLinks]]
-name = "Discord"
-iconifyClass = "media--discord"
-href = "https://discordapp.com/users/1218406319124512821"
 
 [[site.mediaLinks]]
 name = "BARQ!"
@@ -81,11 +66,36 @@ iconifyClass = "media--barq"
 href = "https://barq.app/@YtCharmyngeBole"
 
 [[site.mediaLinks]]
-name = "Plurk"
-iconifyClass = "media--plurk"
-href = "https://plurk.com/YtCharmyngeBole"
+name = "Kemori"
+iconifyClass = "media--kemori"
+href = "https://kemori.app/@ytcharmyngebole"
+
+[[site.mediaLinks]]
+name = "Discord"
+iconifyClass = "media--discord"
+href = "https://discordapp.com/users/1218406319124512821"
+
+[[site.mediaLinks]]
+name = "Instagram"
+iconifyClass = "media--innsuta"
+href = "https://instagram.com/YtCharmyngeBole"
 
 [[site.mediaLinks]]
 name = "Mastodon"
 iconifyClass = "media--mastodon"
 href = "https://furry.engineer/@YtCharmyngeBole"
+
+[[site.mediaLinks]]
+name = "Plurk"
+iconifyClass = "media--plurk"
+href = "https://plurk.com/YtCharmyngeBole"
+
+[[site.mediaLinks]]
+name = "GitHub"
+iconifyClass = "media--github"
+href = "https://github.com/YtCharmyngeBole"
+
+[[site.mediaLinks]]
+name = "Codeberg"
+iconifyClass = "media--codeberg"
+href = "https://codeberg.org/YtCharmyngeBole"
