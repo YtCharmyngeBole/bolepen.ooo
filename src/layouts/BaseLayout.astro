@@ -15,14 +15,31 @@ export interface Props {
   canonicalURL?: string;
 }
 
+/** Loads the site-wide social preview image from `config.toml`, failing the build if it is missing. */
+async function defaultOgImageSrc(): Promise<string> {
+  const image = await loadImageDynamic(config.site.ogImage.src);
+  if (!image) {
+    throw new Error(
+      `config.toml site.ogImage.src not found: ${config.site.ogImage.src}`,
+    );
+  }
+  return image.src;
+}
+
 const {
   title: rawTitle,
   author = config.site.metadata.author,
   description = config.site.metadata.description,
-  ogImageSrc = (await loadImageDynamic(config.site.ogImage.src))?.src,
+  ogImageSrc: rawOgImageSrc,
   ogImageAlt = config.site.ogImage.alt,
   canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
 } = Astro.props;
+
+// Social preview crawlers need an absolute URL.
+const ogImageSrc = new URL(
+  rawOgImageSrc ?? (await defaultOgImageSrc()),
+  Astro.site,
+).href;
 
 const title = rawTitle
   ? `${rawTitle} :: ${config.site.metadata.title}`
