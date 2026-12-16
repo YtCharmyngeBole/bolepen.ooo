@@ -4,6 +4,8 @@
     X-Content-Type-Options: nosniff
     X-Frame-Options: SAMEORIGIN
     Cross-Origin-Opener-Policy: same-origin
+    Cross-Origin-Embedder-Policy: require-corp
+    Cross-Origin-Resource-Policy: cross-origin
     Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 
 /fonts/*
