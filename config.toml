@@ -37,6 +37,14 @@ shortDescription = "Fursonal website for That Charming BOLE"
 description = "Welcome to the home base of That Charming BOLE, your friendly free-spirited doggo. I love belly rubs, making new friends, and sharing my adventures. Come on in and have a look around! Why wait? I don’t bite!"
 startYear = 2023
 
+# Values for /.well-known/security.txt (RFC 9116).
+# `Expires` is generated at build time: the build date (midnight UTC) plus `expiresAfterDays`,
+# capped at "a year less a day" (same date next year, minus one day) to stay under the
+# one-year limit RFC 9116 recommends. Any value of 366 or more always yields the cap.
+[site.security]
+contact = "https://github.com/YtCharmyngeBole/bolepen.ooo/security/advisories/new"
+expiresAfterDays = 366
+
 [site.theme]
 color = "#48215b"
 backgroundColor = "#0e0911"
